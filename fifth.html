@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Layout</title>
+    <style>
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        div {
+            padding: 25px;
+            text-align: center;
+            margin: 5px;
+        }
+
+        .header {
+            background: lightblue;
+        }
+
+        .middle {
+            display: flex;
+        }
+
+        .sidebar {
+            width: 25%;
+            background: lightpink;
+        }
+
+        .content {
+            width: 75%;
+        }
+
+        .content1 {
+            background: lightgreen;
+        }
+
+        .content2 {
+            background: lightyellow;
+        }
+
+        .footer {
+            background: lavender;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">Header</div>
+
+    <div class="middle">
+        <div class="sidebar">Sidebar</div>
+
+        <div class="content">
+            <div class="content1">Content 1</div>
+            <div class="content2">Content 2</div>
+        </div>
+    </div>
+
+    <div class="footer">Footer</div>
+
+</div>
+
+</body>
+</html>
